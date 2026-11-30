@@ -37,7 +37,7 @@ next:      artificial intelligence · machine learning · deep learning
 ### `$ git log --oneline --reverse`
 
 ```diff
-+ a1f3c9e  [Mar 2025]  first line of code
++ a1f3c9e  [Mar 2025]  first serious line of code
 + 4be81d2              WhatsApp clone in vanilla JavaScript
 + 9c07a5f              Instagram clone
 + e3d6b18              React news app with live API data and caching
