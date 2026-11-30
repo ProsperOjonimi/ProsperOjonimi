@@ -1,113 +1,96 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3500&pause=1200&color=6C5CE7&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+Prosper+Joseph+%F0%9F%91%8B;Frontend+Engineer+%2B+Medical+Student;I+build+things+that+actually+matter." alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C5CE7&height=160&section=header&text=Prosper%20Joseph&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Medical%20Student%20%E2%80%A2%20Software%20Engineer%20%E2%80%A2%20Founder&descAlignY=60&descSize=16" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C5CE7&center=true&vCenter=true&width=820&lines=Less+than+two+years+ago%2C+I+had+never+written+code.;Today%2C+students+in+7+countries+use+what+I+built.;I+see+a+real+problem.+I+build+the+whole+solution." alt="Typing SVG" />
+
+<p><i>Ward rounds in the morning. Shipping code at night.<br/>Both demand the same thing: clear thinking under pressure.</i></p>
 
 <br/>
 
-<p><i>Writing React at midnight. Ward rounds in the morning. Both demand the same thing: clear thinking under pressure.</i></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C5CE7&height=100&section=footer" width="100%"/>
-
-</div>
-
-## A bit about me
-
-I'm a 4th-year medical student in Nigeria who also builds production frontend software. 
-
-Honestly, I didn't get into programming because of healthcare. I've always wanted to be an engineer, I love logic, I love math, I love how systems fit together, and that never really left me even after I ended up in medicine. So at some point I just decided to chase it and started learning to code, purely because it was what I wanted to do.
-
-It was only later, once I was deep into medical school and building software at the same time, that it clicked: why not bring these two together? That's where Rounds came from. I took what I was learning as an engineer and used it to build something that makes clinical reasoning better, not just for me, but for other students too.
-
-Today that looks like two things running in parallel. On **[Rounds](https://roundslive.com)**, I'm the solo founder building an AI clinical reasoning trainer, and on **[EventPlanna](https://eventplanna.com)**, I'm part of the frontend team shipping an event management platform.
-
-**Currently:** open to frontend engineering roles, refining my product, and working toward the long game: AI and machine learning applied to healthcare.
-
----
-
-## 🛠️ Stack
-
-<div align="center">
-
-### What I ship with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind&theme=dark" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-%23000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
-</p>
-
-### State & data fetching
-
-<p>
-  <img src="https://skillicons.dev/icons?i=redux&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/React_Query-%23FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
-</p>
-
-### Backend & database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Next.js_API_Routes-%23000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-</p>
-
-### Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode&theme=dark" />
-</p>
-
-### Learning next
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,docker&theme=dark" />
-   <img src="https://img.shields.io/badge/React_Native-%2361DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Machine_Learning-%23FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-</p>
-
-</div>
-
----
-
-## 🚀 Projects
-
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td align="center"><h2>370+</h2><sub>users on Rounds</sub></td>
+    <td align="center"><h2>7</h2><sub>countries, 3 continents</sub></td>
+    <td align="center"><h2>🥇 1st</h2><sub>out of 76 entries</sub></td>
+    <td align="center"><h2>2,000+</h2><sub>GitHub contributions</sub></td>
+  </tr>
+</table>
 
-### 🎟️ [EventPlanna](https://eventplanna.com)
+</div>
 
-An all-in-one event management platform. Budget tracking, AI-powered vendor matching from a verified vendor network, task management, team collaboration, drag-and-drop timelines, event templates, and more, all on a pay-as-you-go credit model with no subscriptions.
+---
 
-I'm part of the frontend engineering team. My work spans the core product flows: onboarding, the dashboard, the credit system, the create-event flow, plus deep API integration work wiring real data across features that actually move the product forward.
+## Who I am
 
-**Stack:**
+I'm a 4th-year medical student in Nigeria and a self-taught software engineer.
+
+I didn't get into code because of healthcare. I've always loved logic, math and how systems fit together, and that never left me, even after I ended up in medicine. So I started learning to code because it's what I wanted to do.
+
+Somewhere between ward rounds and late-night builds, it clicked: why not bring the two together? That's how **Rounds** was born. Medicine is one place I build. It won't be the only one.
+
+**Right now:** growing as a software engineer, building real products, and going deep into artificial intelligence and machine learning.
+
+---
+
+## 🧠 Featured: [Rounds](https://roundslive.com)
+
+> **Practice. Reason. Defend.**
+
+Medical school trains us to remember. Nobody trains us to think.
+
+Rounds is an AI clinical reasoning trainer. Students work through fully written-up clinical cases, commit to their differentials, order the investigations they think they need, and defend every decision to an AI consultant, **Dr. Prosper**, who pushes back the way a real consultant does on ward rounds. No hand-holding. No early reveals.
+
+**I built it alone, end to end.** I designed the product, wrote the cases and engineered the whole system: authentication, database, the AI consultant, real-time notifications, push notifications, transactional email and an admin dashboard. The first version shipped in six weeks, in the middle of 4th year. Then I rebuilt the entire case experience in v2 based on how students actually used it.
+
+| | |
+|---|---|
+| 👥 **Users** | 370+ across 7 countries: Nigeria, UK, Canada, Cameroon, Kenya, Uganda, Sierra Leone |
+| 📚 **Cases** | 110 detailed clinical cases |
+| 🥇 **Won** | 1st place out of 76 entries, Nigerian TeleHealth Conference Youth Health Innovation Hackathon |
+| 🏁 **Finalist** | NIMSA Frontier Innovation Challenge 2026 |
+| 📋 **Shortlisted** | Wema Bank Hackaholics 7.0 · Startup Abuja Innovation Challenge |
+
+<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase,postgres&theme=dark" />
+
+---
+
+## 🎟️ [EventPlanna](https://eventplanna.com)
+
+An all-in-one event management platform: budget tracking, AI-powered vendor matching, task management, team collaboration, timelines and templates, on a pay-as-you-go credit model.
+
+I'm on the frontend engineering team. I built core product flows (onboarding, the dashboard, the create-event flow and the credit system) and handled deep API integration across features, working side by side with another frontend engineer and the backend team.
 
 <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind&theme=dark" />
 <img src="https://img.shields.io/badge/React_Query-%23FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
 <img src="https://img.shields.io/badge/shadcn%2Fui-%23000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
 
-  </td>
-    <td width="50%" valign="top">
+---
 
-### 🧪 [Rounds](https://roundslive.com)
+## 🛠️ Toolbox
 
-An AI clinical reasoning trainer I designed and built solo, from scratch, in about six weeks during my 4th year of med school. You walk through a real clinical case and present your thinking out loud to an AI consultant, "Dr. Prosper," who pushes back like a real attending would. No hand-holding, no revealing the diagnosis early.
+<div align="center">
 
-It started with 109+ cases and a couple hundred students using it live. I recently completed a full v2 rebuild: richer, more realistic cases, a proper interaction flow, and a consultant that actually feels human to talk to.
+**Build**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind&theme=dark" />
 
-**Stack:**
+**Data & backend**<br/>
+<img src="https://skillicons.dev/icons?i=supabase,postgres,redux&theme=dark" />
+<img src="https://img.shields.io/badge/React_Query-%23FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase&theme=dark" />
-<img src="https://img.shields.io/badge/Grok_API-%23000000?style=for-the-badge&logo=xai&logoColor=white" />
+**Workflow**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel&theme=dark" />
 
-  </td>
-  </tr>
-</table>
+**Going deep next**<br/>
+<img src="https://skillicons.dev/icons?i=python,nodejs,docker&theme=dark" />
+<img src="https://img.shields.io/badge/React_Native-%2361DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Machine_Learning-%23FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+
+</div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 The receipts
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ProsperOjonimi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=6C5CE7&icon_color=6C5CE7&text_color=c9d1d9" />
@@ -124,12 +107,20 @@ It started with 109+ cases and a couple hundred students using it live. I recent
 
 ---
 
-## 🤝 Find me here
+## 🤝 Let's build something
 
 <div align="center">
 
+<a href="https://roundslive.com">
+  <img src="https://img.shields.io/badge/Try_Rounds-%236C5CE7?style=for-the-badge&logoColor=white" />
+</a>
+&nbsp;
 <a href="https://linkedin.com/in/prosperjoseph">
   <img src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://x.com/prosperojonimi">
+  <img src="https://img.shields.io/badge/X-%23000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
 &nbsp;
 <a href="https://www.instagram.com/ojonimiii/">
@@ -138,9 +129,8 @@ It started with 109+ cases and a couple hundred students using it live. I recent
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Available+for+work+%7C;Headed+toward+AI%2FML+in+healthcare.;Building+at+the+medicine-tech+intersection.;Always+open+to+a+good+conversation." alt="Footer Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Open+to+remote+software+engineering+roles.;Going+deep+into+AI+and+machine+learning.;Always+open+to+a+good+conversation." alt="Footer Typing" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6C5CE7&height=100&section=footer" width="100%"/>
 
 </div>
-
