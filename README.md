@@ -102,8 +102,6 @@ An event management platform. Frontend engineer on the team.
 
 <img src="https://streak-stats.demolab.com/?user=ProsperOjonimi&theme=tokyonight&hide_border=true&background=00000000&ring=6C5CE7&fire=6C5CE7&currStreakLabel=6C5CE7" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ProsperOjonimi&theme=tokyo-night&hide_border=true&bg_color=00000000&color=6C5CE7&line=6C5CE7&point=ffffff" width="95%"/>
-
 </div>
 
 ---
